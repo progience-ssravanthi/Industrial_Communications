@@ -1,0 +1,26 @@
+# Embedded build artifacts
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.cyclo
+*.su
+
+# ESP-IDF
+build/
+managed_components/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Temporary files
+*.backup
+*.bak
+*.tmp
+
+# Credentials
+.env

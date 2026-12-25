@@ -1,0 +1,14 @@
+#ifndef DEVICE_CONFIG_H
+#define DEVICE_CONFIG_H
+
+#define UART_PORT "/dev/ttyAMA0"
+#define RESPONSE_TIMEOUT_MS 1000
+#define REG_COUNT 4
+#define SERVER1_ADDRESS 1
+#define SERVER2_ADDRESS 2
+#define SERVER3_ADDRESS 3
+#define SERVER4_ADDRESS 4
+#define SERVER_COUNT 4
+#define SCHEDULER_SLOT_MS 100
+
+#endif

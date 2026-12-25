@@ -1,0 +1,17 @@
+#ifndef DEVICE_CONFIG_H
+#define DEVICE_CONFIG_H
+#define UART_DEVICE "/dev/ttyAMA0"
+#define BAUD_RATE 9600
+#define DATA_BITS 8
+#define PARITY 'E'
+#define STOP_BITS 1
+#define REGISTER_COUNT 4
+#define SLAVE_COUNT 4
+#define MAX_RETRIES 3
+#define RESPONSE_TIMEOUT_SEC 1
+#define RESPONSE_TIMEOUT_USEC 0
+#define BYTE_TIMEOUT_SEC 0
+#define BYTE_TIMEOUT_USEC 500000
+#define RETRY_DELAY_MS 200
+#define POLL_INTERVAL_MS 100
+#endif
